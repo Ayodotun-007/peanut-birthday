@@ -1,0 +1,2 @@
+Put your photos and videos in this folder.
+Then list them in src/content.js, e.g. "photos/beach.jpg".

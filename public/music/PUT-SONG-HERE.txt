@@ -1,0 +1,2 @@
+Put your song here and name it song.mp3
+(or change music.src in src/content.js).
